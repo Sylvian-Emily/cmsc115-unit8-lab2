@@ -9,6 +9,7 @@ public class NumberProgram {
     }
 
     public static int findResult(int[] values) {
+        //Insert method logic here
         return 0;
     }
 }
